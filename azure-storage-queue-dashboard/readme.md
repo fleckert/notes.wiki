@@ -12,13 +12,7 @@ The [Markdown tile](https://docs.microsoft.com/en-us/azure/azure-portal/azure-po
 
 The URL points in this example to an Azure Function that queries the [Azure Storage queues](https://docs.microsoft.com/en-us/azure/storage/queues/storage-queues-introduction) and returns Markdown with the information that has to be displayed within the [Azure Portal Dashboard](https://docs.microsoft.com/en-us/azure/azure-portal/azure-portal-dashboards).
 
-This is as easy to [setup](https://docs.microsoft.com/en-us/azure/azure-portal/azure-portal-markdown-tile) as it gets...
-
-![azure-portal-markdown-tile.jpg](./azure-portal-markdown-tile.jpg)
-
-... and failed.
-
-![markdown-tile-failed.jpg](./markdown-tile-failed.jpg)
+This is as easy to [setup](https://docs.microsoft.com/en-us/azure/azure-portal/azure-portal-markdown-tile) as it gets... and failed.
 
 ```
 There was an issue accessing the content. Please try again.
@@ -30,7 +24,8 @@ Fiddler didn't show any failures.
 This puzzled me for a moment... looking at the debugging console showed the reason for this.
 
 ```
-Access to XMLHttpRequest at 'https://...' from origin 'https://...' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+Access to XMLHttpRequest at 'https://...' from origin 'https://...' has been blocked by CORS policy:
+No 'Access-Control-Allow-Origin' header is present on the requested resource.
 ```            
 
 Azure Functions Node Sample code to set "Access-Control-Allow-Origin" and "Cache-Control".
