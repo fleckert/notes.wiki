@@ -3,7 +3,7 @@
 I was trying to show the length of Azure Storage Queues within the [Azure Portal Dashboard](https://docs.microsoft.com/en-us/azure/azure-portal/azure-portal-dashboards).
 A feasible approach would be to enable [Azure Queue Storage Logs](https://docs.microsoft.com/en-us/azure/storage/queues/monitor-queue-storage-reference) and create a [Log Analytics query](https://docs.microsoft.com/en-us/azure/azure-monitor/visualize/tutorial-logs-dashboards) and use the [Log Analytics tile](https://docs.microsoft.com/en-us/azure/azure-monitor/app/tutorial-app-dashboards#add-logs-query) within the [Azure Portal Dashboard](https://docs.microsoft.com/en-us/azure/azure-portal/azure-portal-dashboards).
 
-Well, in my situation, [Azure Queue Storage Logs](https://docs.microsoft.com/en-us/azure/storage/queues/monitor-queue-storage-reference) the presented information must/should be/... up to date and log generation/log query latency disqualified this apporach.
+Well, my use case ruled out [Azure Queue Storage Logs](https://docs.microsoft.com/en-us/azure/storage/queues/monitor-queue-storage-reference) as the presented information must be up to date and log generation/log query latency disqualified this approach.
 
 This is therefore about an alternative approach.
 
