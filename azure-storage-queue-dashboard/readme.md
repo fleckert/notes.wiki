@@ -14,11 +14,11 @@ The URL points in this example to an Azure Function that queries the [Azure Stor
 
 This is as easy to [setup](https://docs.microsoft.com/en-us/azure/azure-portal/azure-portal-markdown-tile) as it gets...
 
-![azure-portal-markdown-tile.jpg](azure-portal-markdown-tile.jpg)
+![azure-portal-markdown-tile.jpg](./azure-portal-markdown-tile.jpg)
 
 ... and failed.
 
-![markdown-tile-failed.jpg](markdown-tile-failed.jpg)
+![markdown-tile-failed.jpg](./markdown-tile-failed.jpg)
 
 ```
 There was an issue accessing the content. Please try again.
